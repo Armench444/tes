@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+data/
+eva/workspaces/agent-*/
+logs/
+.venv/
+*.egg-info/
+dist/
+build/
